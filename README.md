@@ -44,7 +44,7 @@ You need a Linux PC (`x86_64`) with [Nix](https://nixos.org/download/) and flake
 Then build, sign, install and start it with [tizenforge](https://github.com/TizenForge/tizenforge):
 
 ```sh
-tizenforge run . --keep
+tizenforge run --root . --keep
 ```
 
 Without your own ROM, `nix build` in this repository packages the free 240p Test Suite.
