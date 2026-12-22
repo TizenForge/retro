@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <title>TizenForge · retro</title>
+  <rect rx="12" width="64" height="64" fill="#16181C"/>
+  <g fill="#FF591A">
+    <path fill-rule="evenodd" d="M9 24Q10.5 15 20 15H44Q53.5 15 55 24L58 42Q59.5 50 52 50H48Q45 50 42 46L38 41H26L22 46Q19 50 16 50H12Q4.5 50 6 42Z M18 21H23V26H28V31H23V36H18V31H13V26H18Z M31 34L39.8 23H44L35.2 34Z M39 34L47.8 23H52L43.2 34Z"/>
+  </g>
+</svg>

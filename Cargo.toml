@@ -1,0 +1,26 @@
+[package]
+name = "tizenforge-retro"
+version = "0.1.0"
+publish = false
+edition = "2024"
+rust-version = "1.100"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+tizenforge-app = { git = "https://github.com/TizenForge/platform.git" }
+tizenforge-gamepad = { git = "https://github.com/TizenForge/platform.git" }
+tizenforge-media = { git = "https://github.com/TizenForge/platform.git" }
+tizenforge-window = { git = "https://github.com/TizenForge/platform.git" }
+log = "0.4"
+libc = "0.2"
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
