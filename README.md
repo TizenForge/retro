@@ -2,9 +2,9 @@
 
 # TizenForge Retro
 
-> Most of the code and the documentation in this repository were written with AI tools.
+Turn one game you own into a Samsung TV app. Play with a gamepad or the remote. The TV package includes the ROM, a [libretro](https://www.libretro.com/) core and the player. It needs no root or separate emulator app.
 
-retro packages a retro game as a standalone app for Samsung Tizen TVs. You give a ROM to the function `lib.wrap`, and you get a `.tpk` package. The package has the player, one [libretro](https://www.libretro.com/) core and the ROM, so it needs no other app on the TV.
+[Package a game](#package-a-game) · [Controls](#play) · [Remove a game](#remove-a-game)
 
 ## Status
 
@@ -41,10 +41,11 @@ You need a Linux PC (`x86_64`) with [Nix](https://nixos.org/download/) and flake
 }
 ```
 
-Then build, sign, install and start it with [tizenforge](https://github.com/TizenForge/tizenforge):
+Enable Developer Mode and use the [development CLI](https://github.com/TizenForge/tizenforge#getting-started). Check the TV, then build, install and start the game from the folder with the flake.
 
 ```sh
-tizenforge run --root . --keep
+tizenforge check
+tizenforge run .
 ```
 
 Without your own ROM, `nix build` in this repository packages the free 240p Test Suite.
@@ -73,6 +74,14 @@ Connect a game pad to the TV over Bluetooth or USB, as for other apps. The game 
 
 The app keeps the save file and the position in its data folder. An update of the package keeps the save file. A new core or a new ROM removes the saved position. If you uninstall the app, the TV deletes both.
 
+## Remove a game
+
+Uninstalling deletes the save file and saved position. Use the package ID of your game. For the example above, run this command.
+
+```sh
+tizenforge uninstall io.github.tizenforge.rom.my-game
+```
+
 ## Limits
 
 - A game cannot change its disc.
@@ -82,6 +91,8 @@ The app keeps the save file and the position in its data folder. An update of th
 
 - [Arguments of wrap](docs/wrap.md) lists the arguments of `lib.wrap`.
 - [Development](docs/development.md) describes the source, the cores, the session and the game pads.
+
+> Most of the code and the documentation in this repository were written with AI tools.
 
 ## License
 
