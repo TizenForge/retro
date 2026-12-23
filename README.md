@@ -41,10 +41,9 @@ You need a Linux PC (`x86_64`) with [Nix](https://nixos.org/download/) and flake
 }
 ```
 
-Enable Developer Mode and use the [TizenForge CLI](https://github.com/TizenForge/tizenforge#getting-started). Check the TV, then build, install and start the game from the folder with the flake.
+Enable Developer Mode and use the [TizenForge CLI](https://github.com/TizenForge/tizenforge#getting-started). Build, install and start the game from the folder with the flake.
 
 ```sh
-tizenforge check
 tizenforge run .
 ```
 
